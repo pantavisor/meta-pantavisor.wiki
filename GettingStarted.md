@@ -37,18 +37,12 @@ The first choice you have to make is if you want to make a 'root container' out 
 image target. The default is to use the 'core-image-minimal' target of poky to produce a container
 for you that gets automatically added to the remix.
 
-If you have your own yocto image and want to transition to using pantavisor its often a good idea
-to use your image target here.
+For existing yocto developers its usually a good idea to start with making a container out of your
+previous userspace. In this way you can start transitioning to a world of containers on embedded in an
+iterative manner.
 
 Its also possible to build a pantavisor-remix without baking the yocto userspace into a container.
 Simply unselect the `Make root container` option and select from the list of the other containers instead.
-
-If you choose that route its usually advisable to select a container that offers networking.
-
-We recommend to use the `pvwificonnect` container as a starting point for that.
-
-Having the `pvr-sdk` container installed is also a good choice as it gives you some
-on device developer convenience and the PVTX UI webserver.
 
 ## Build
 
@@ -57,6 +51,8 @@ To build you would again use kas
 ```
 kas build
 ```
+
+The output can be found in the `deploy` directory for your machine in the build/ hierarchy.
 
 ## Update to latest
 
