@@ -21,11 +21,25 @@ kas menu
 1. Select a Machine filter for your board (e.g. sunxi for allwinner boards)
 1. Select machine (e.g. sunxi orange pi r1)
 1. Select the containers to add to the 'pantavisor-remix' image (keep the default: pvr-sdk)
-1. Run 'Build'
+1. Save & Exit
 
 This will save your selection in a file called .config.yaml and will start the build.
 
-To build without using the menu you can use the `kas build` command
+## Build
+
+To build you would again use kas
+
+```
+kas build
+```
+
+## Update to latest
+
+To update the locally checked out meta layers you can use kas
+
+```
+kas checkout --update
+```
 
 Once finished your image will be in build/ directory.
 
