@@ -3,12 +3,12 @@ from the same "Machine Filter"
 
 Below individual pages for each type of Machine
 
-* [Install on Variscite Boards](Install on Variscite Boards)
-* [Install on NXP Eval Boards](Install on NXP Eval Boards)
-* [Install on Coral NXP Board](Install on Coral NXP Board)
-* [Install on RaspberryPi Boards](Install on RaspberryPi Boards)
-* [Install on Rockchip Boards](Install on Rockchip Boards)
-* [Install on Allwinner Boards (SunXI)](Install on Allwinner Boards (SunXI))
-* [Install on TI Boards (EVK and Beagle)](Install on TI Boards (EVK and Beagle))
-* [Install on RISC-V Boards](Install on RISC-V Boards)
+* [Install on Variscite Boards](InstallonVarisciteBoards)
+* [Install on NXP Eval Boards](InstallonNXPEvalBoards)
+* [Install on Coral NXP Board](InstallonCoralNXPBoard)
+* [Install on RaspberryPi Boards](InstallonRaspberryPiBoards)
+* [Install on Rockchip Boards](InstallonRockchipBoards)
+* [Install on Allwinner Boards (SunXI)](InstallonAllwinnerSunxiBoards)
+* [Install on TI Boards (EVK and Beagle)](InstallonTIBoards)
+* [Install on RISC-V Boards](InstallonRISC-VBoards)
 
