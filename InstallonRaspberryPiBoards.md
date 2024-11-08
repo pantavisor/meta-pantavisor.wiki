@@ -1,0 +1,1 @@
+For installation instructions please see: [Install on raspberrypi](https://github.com/pantavisor/meta-pantavisor/wiki/InstallSDcard)
