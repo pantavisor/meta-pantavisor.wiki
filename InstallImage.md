@@ -1,6 +1,9 @@
 Install Instructions for various boards may differ, but usually are quite similar for the machines
 from the same "Machine Filter"
 
+Generic SD card image flashing
+* [Install on Boards with SD card](InstallSDcard)
+
 Below individual pages for each type of Machine
 
 * [Install on Variscite Boards](InstallonVarisciteBoards)
