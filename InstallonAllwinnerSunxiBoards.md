@@ -1,0 +1,1 @@
+For installation instructions please see: [Install on Sunxi](InstallSDcard)
