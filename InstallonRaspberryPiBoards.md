@@ -1,1 +1,1 @@
-For installation instructions please see: [Install on RaspberryPi](InstallSDcard)
+For installation instructions please see: [Install on SDCard](InstallSDcard)
